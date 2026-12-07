@@ -95,16 +95,19 @@ as anyway perflock calls of these resources would fail. -->
         <Config MajorValue="0x5" MinorValue="0xF" Target="sdm429" Supported="yes" /> <!-- schedutil.hispeed_freq -->
         <Config MajorValue="0x5" MinorValue="0xF" Target="qm215" Supported="yes" Node="/sys/devices/system/cpu/cpufreq/schedutil/hispeed_freq" /> <!-- schedutil.hispeed_freq -->
         <Config MajorValue="0x5" MinorValue="0xF" Target="msm8917" Supported="yes" Node="/sys/devices/system/cpu/cpufreq/schedutil/hispeed_freq" /> <!-- schedutil.hispeed_freq -->
+        <Config MajorValue="0x5" MinorValue="0xF" Target="msm8937" Kernel="4.9" Supported="yes" /> <!-- schedutil.hispeed_freq -->
 
         <Config MajorValue="0x5" MinorValue="0x10" Target="sdm439" Supported="yes" /> <!-- schedutil.hispeed_load -->
         <Config MajorValue="0x5" MinorValue="0x10" Target="sdm429" Supported="yes" /> <!-- schedutil.hispeed_load -->
         <Config MajorValue="0x5" MinorValue="0x10" Target="qm215" Supported="yes" Node="/sys/devices/system/cpu/cpufreq/schedutil/hispeed_load" /> <!-- schedutil.hispeed_load -->
         <Config MajorValue="0x5" MinorValue="0x10" Target="msm8917" Supported="yes" Node="/sys/devices/system/cpu/cpufreq/schedutil/hispeed_load" /> <!-- schedutil.hispeed_load -->
+        <Config MajorValue="0x5" MinorValue="0x10" Target="msm8937" Kernel="4.9" Supported="yes" /> <!-- schedutil.hispeed_load -->
 
         <Config MajorValue="0x5" MinorValue="0x11" Target="sdm439" Supported="yes" /> <!-- schedutil.predictive_load -->
         <Config MajorValue="0x5" MinorValue="0x11" Target="sdm429" Supported="yes" Node="/sys/devices/system/cpu/cpufreq/schedutil/pl" /> <!-- schedutil.predictive_load -->
         <Config MajorValue="0x5" MinorValue="0x11" Target="qm215" Supported="yes" Node="/sys/devices/system/cpu/cpufreq/schedutil/pl" /> <!-- schedutil.predictive_load -->
         <Config MajorValue="0x5" MinorValue="0x11" Target="msm8917" Supported="yes" Node="/sys/devices/system/cpu/cpufreq/schedutil/pl" /> <!-- schedutil.predictive_load -->
+        <Config MajorValue="0x5" MinorValue="0x11" Target="msm8937" Kernel="4.9" Supported="yes" /> <!-- schedutil.predictive_load -->
 
         <Config MajorValue="0x9" MinorValue="0x7" Supported="yes" /> <!-- cpu.notify_on_migrate -->
 
